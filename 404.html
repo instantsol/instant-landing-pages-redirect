@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
+  <title>Redirecionando...</title>
+  <script>
+    // Rotas antigas sem arquivo próprio (variações de maiúscula, sem barra final, .html).
+    var mapa = {
+  "instant-cloud-voice": "https://solucoes.instant.com.br/instant-cloud-voice/",
+  "instant-voice": "https://solucoes.instant.com.br/instant-cloud-voice/",
+  "chat-chatbot-aais": "https://solucoes.instant.com.br/chat-chatbot-aais/",
+  "canais-prospeccao": "https://solucoes.instant.com.br/parceiros/",
+  "parceiros": "https://solucoes.instant.com.br/parceiros/",
+  "rtm": "https://solucoes.instant.com.br/rtm/",
+  "rtm-v2": "https://solucoes.instant.com.br/rtm/",
+  "instant-builder": "https://solucoes.instant.com.br/"
+};
+    var caminho = window.location.pathname.replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "").toLowerCase();
+    var destino = mapa[caminho] || "https://solucoes.instant.com.br/";
+    window.location.replace(destino + window.location.search + window.location.hash);
+  </script>
+</head>
+<body>
+  <p>Página não encontrada. <a href="https://solucoes.instant.com.br/">Continuar</a>.</p>
+</body>
+</html>
